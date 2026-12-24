@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="[https://avatars.githubusercontent.com/u/327652386?s=200&v=4](https://avatars.githubusercontent.com/u/327652386?s=200&v=4)" width="120" alt="DevHub Community">
+<img src="[https://github.com/devhub-community-staff.png](https://github.com/devhub-community-staff.png)" width="120" alt="DevHub Community">
 
 # DevHub Community
 
